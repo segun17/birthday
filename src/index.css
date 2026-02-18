@@ -1,0 +1,88 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
+/* Tailwind v4 import */
+@import "tailwindcss";
+
+/* Define CSS variables */
+:root {
+  --navy: #0a192f;
+  --navy-light: #112240;
+  --gold: #FFD700;
+  --gold-light: #FFE55C;
+  --white: #FFFFFF;
+  --offwhite: #F8F9FA;
+}
+
+/* Apply directly */
+body {
+  margin: 0;
+  background-color: var(--navy);
+  color: var(--offwhite);
+  font-family: 'Poppins', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom classes (will work with Tailwind v4) */
+.bg-navy { background-color: var(--navy) !important; }
+.bg-navy-light { background-color: var(--navy-light) !important; }
+.text-gold { color: var(--gold) !important; }
+.text-gold-light { color: var(--gold-light) !important; }
+.border-gold { border-color: var(--gold) !important; }
+
+/* Font classes */
+.font-happy-birthday {
+  font-family: 'Dancing Script', cursive !important;
+}
+
+.font-name {
+  font-family: 'Playfair Display', serif !important;
+}
+
+.font-wishes {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--navy);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 4px;
+}
+
+/* Custom animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes star-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@keyframes gold-glow {
+  0%, 100% { filter: drop-shadow(0 0 5px rgba(255, 215, 0, 0.5)); }
+  50% { filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.8)); }
+}
+
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
+
+.star-twinkle {
+  animation: star-twinkle 2s ease-in-out infinite;
+}
+
+.gold-glow {
+  animation: gold-glow 2s ease-in-out infinite;
+}
